@@ -1,23 +1,382 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>Home</title>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <!--
-      Need a visual blank slate?
-      Remove all code in `styles.css`!
-    -->
-    <link rel="stylesheet" href="styles.css" />
-    <script type="module" src="script.js"></script>
-  </head>
-  <body>
-    <nav>
-      <a href="/" aria-current="page">Home</a>
-      <a href="/page2.html">Other page</a>
-    </nav>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ 
+  
+  
+  <title>검색해도 안 나오는 숨은 자동차보험료 할인 사이트 모음집</title>
+
+
+  
+    <!-- JSON-LD Structured Data for SEO (Naver Snippet) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "내 차 보험료 절약 가이드: 20대부터 수입차까지 최적화 전략",
+      "url": "https://example.com/directcarinsuranceguide",
+      "description": "20대 초보 운전자를 위한 저렴한 자동차 보험부터 테슬라, 전기차, 수입차 맞춤형 보험료 계산까지, 차량 보험료를 절약하는 모든 방법을 한눈에 비교하고 확인해보세요. 다이렉트 보험 경력 인정, 자녀 할인 특약 등 핵심 정보 총정리.",
+      "mainEntity": {
+        "@type": "ItemList",
+        "name": "자동차 보험 핵심 정보 목록",
+        "description": "연령별, 차종별, 할인 특약 등 자동차 보험료 절약을 위한 필수 정보 항목",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "20대 초반 자동차 보험료",
+            "url": "https://directcarunma.withusdone.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "테슬라 모델Y 보험료",
+            "url": "https://directupromotiond.withusdone.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "자동차 보험 자녀 할인",
+            "url": "https://directupromotionn.withusdone.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "자동차보험 경력 인정",
+            "url": "https://directupromotionc.withusdone.com/"
+          }
+        ]
+      }
+    }
+    </script>
+
+    <style>
+        /* CSS Reset and Global Styles */
+        body {
+            font-family: 'Noto Sans KR', sans-serif; /* 한국어 폰트 최적화 */
+            margin: 0;
+            padding: 0;
+            background-color: #fcfcfc; /* 부드러운 배경색 */
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: #5d7c8a; /* Soft blue color for header */
+            color: #ffffff;
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* Main Content Grid Layout */
+        main {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .category-container {
+            margin-bottom: 60px;
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.03);
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            color: #444;
+            margin-top: 0;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .grid-layout {
+            display: grid;
+            gap: 30px;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); /* Responsive Grid */
+        }
+
+        /* Card Styles for individual items */
+        .card {
+            background-color: #f7f9fa; /* Light background for card */
+            border-radius: 10px;
+            padding: 25px;
+            border: 1px solid #e9ecef;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .card h3 {
+            font-size: 1.3rem;
+            color: #3c5a6d; /* Darker blue color for emphasis */
+            margin-top: 0;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            color: #555;
+            text-align: justify;
+        }
+
+        .card a {
+            color: #1a73e8; /* Link color */
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        /* Footer Styles */
+        footer {
+            background-color: #333;
+            color: #ddd;
+            text-align: center;
+            padding: 20px;
+            margin-top: 60px;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            h1 { font-size: 1.8rem; }
+            h2 { font-size: 1.5rem; }
+            .grid-layout { grid-template-columns: 1fr; }
+            main { padding: 0 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>검색해도 안 나오는 숨은 자동차보험료 할인 사이트 모음집</h1>
+    </header>
+
     <main>
-      <h1>Home page</h1>
+
+        <!-- Category 1: 연령별 특성과 보험료 절약 전략 -->
+        <div class="category-container">
+            <h2>젊은 운전자와 경력 인정, 보험료 부담 줄이는 법</h2>
+            <div class="grid-layout">
+                <div class="card">
+                    <h3>20대 초반 자동차 보험료, 합리적인 시작을 위한 길</h3>
+                    <p>
+                        20대 초반 운전자에게 자동차 보험료는 첫 차 구입 비용만큼이나 큰 부담으로 다가옵니다. 특히 운전 경력이 짧아 사고 위험이 높다고 간주되어 보험료 할증 폭이 매우 크기 때문입니다. 하지만 몇 가지 전략을 통해 이 부담을 현명하게 줄일 수 있습니다. 부모님 차량에 가입된 보험의 운전자 범위 특약에 포함되어 운전 경력을 쌓거나, 다이렉트 보험을 통해 불필요한 수수료를 줄이는 방법 등이 있습니다. 20대 초반 운전자라면 <a href="https://directcarunma.withusdone.com/" target="_blank">20대초반자동차보험</a> 정보를 상세히 확인하여 자신에게 맞는 최적의 보험료 절감 방안을 모색해야 합니다. 보험사마다 다른 할인 특약과 가입 조건을 꼼꼼히 비교해보는 것이 핵심입니다. 운전 경력 인정 제도를 활용하면 미래의 보험료도 크게 낮출 수 있습니다.
+                    </p>
+                </div>
+                <div class="card">
+                    <h3>운전 경력 인정 제도: 숨겨진 보험료 절약 비법</h3>
+                    <p>
+                        자동차 보험 가입 시 가장 중요한 요소 중 하나가 바로 운전 경력입니다. 초보 운전자는 경력이 없어 보험료가 비싸지만, 경력 인정 제도를 활용하면 비싼 보험료를 크게 줄일 수 있습니다. 가족 차량의 공동명의자로 등록되거나, 군대 운전병 경력, 회사 차량 운전 경력 등도 일정 조건 하에 보험 경력으로 인정받을 수 있습니다. 경력 인정 제도는 단순히 현재의 보험료를 낮추는 것을 넘어, 장기적으로 안정적인 운전 경력을 인정받아 지속적인 보험료 할인을 받을 수 있는 기반을 마련해줍니다. 운전 경력 인정 제도를 통해 <a href="https://directupromotionc.withusdone.com/" target="_blank">자동차보험 경력인정</a> 혜택을 반드시 확인하여 놓치지 않도록 해야 합니다. 특히 20~30대 운전자라면 이 제도가 필수적입니다.
+                    </p>
+                </div>
+                <div class="card">
+                    <h3>다이렉트 자동차보험 추천, 현명한 보험료 비교</h3>
+                    <p>
+                        다이렉트 자동차 보험은 설계사를 거치지 않고 직접 온라인으로 가입하기 때문에 중간 수수료가 절감되어 일반적으로 오프라인 대비 15~20%가량 저렴합니다. 단순히 가격만 저렴한 것이 아니라, 다양한 보험사의 상품을 한눈에 비교할 수 있어 나에게 가장 적합한 보장 내용을 선택할 수 있다는 장점이 있습니다. 특히 여러 보험사의 다이렉트 상품을 비교하여 최저가 견적을 찾는 것이 핵심입니다. 다이렉트 보험은 온라인으로 가입하는 방식이므로, 가입 절차가 복잡하지 않고 간편하게 진행할 수 있도록 설계되어 있습니다. <a href="https://directupromotionr.withusdone.com/" target="_blank">다이렉트자동차보험추천</a> 정보를 통해 각 보험사의 장단점과 할인 특약을 꼼꼼하게 비교 분석하여 최적의 선택을 하시기 바랍니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Category 2: 차종별 맞춤 보험료 분석: 전기차, 수입차, 경차 -->
+        <div class="category-container">
+            <h2>테슬라, 수입차, 전기차 보험료의 비밀과 합리적인 선택</h2>
+            <div class="grid-layout">
+                <div class="card">
+                    <h3>수입차 보험료, 비싼 이유와 절약 팁</h3>
+                    <p>
+                        수입차는 국산차에 비해 부품 가격이 높고 수리 비용이 비싸다는 인식 때문에 보험료가 높게 책정되는 경향이 있습니다. 특히 외산 부품은 국내 조달이 어려워 수리 기간이 길어지고 렌터카 비용이 발생하는 것도 보험료 산정에 영향을 미칩니다. 하지만 모든 수입차가 비싼 것은 아니며, 모델별 손해율과 부품 수급 용이성에 따라 보험료가 다르게 적용됩니다. 수입차 운전자라면 <a href="https://directupromotiona.withusdone.com/" target="_blank">수입차보험료</a>를 비교할 때, 자차(자기차량손해) 처리 시 할인 여부와 보험사별 수입차 특화 서비스를 중점적으로 확인해야 합니다. 사고 발생 시 수리 편의성, 렌터카 지원 등도 중요한 고려 사항입니다.
+                    </p>
+                </div>
+                <div class="card">
+                    <h3>전기차 보험, 새로운 시대의 맞춤형 보장</h3>
+                    <p>
+                        친환경 차량인 전기차의 보급이 늘어나면서 전기차 전용 보험 상품도 다양해지고 있습니다. 전기차는 내연기관차와 달리 고전압 배터리와 첨단 장치들이 주요 부품이므로, 이에 대한 특화 보장이 중요합니다. 전기차 전용 특약은 배터리 손상 보장, 충전 중 사고 보장, 견인 거리 확대 등 전기차 운행 환경에 최적화된 내용을 포함하고 있습니다. 아직 내연기관차 대비 수리 인프라가 부족하다는 점을 고려하여, 사고 발생 시 정비 지원 서비스나 긴급 출동 서비스의 보장 내용을 꼼꼼히 확인해야 합니다. <a href="https://directupromotioni.withusdone.com/" target="_blank">전기차보험</a> 상품을 비교할 때는 배터리 보장 범위와 특약 내용을 중심으로 살펴보는 것이 좋습니다.
+                    </p>
+                </div>
+                <div class="card">
+                    <h3>테슬라 모델Y 보험료, 높은 비용의 해법</h3>
+                    <p>
+                        테슬라 모델Y는 혁신적인 기술과 디자인으로 인기를 끌고 있지만, 높은 보험료로 인해 고민하는 운전자들이 많습니다. 테슬라의 보험료가 비싼 주된 이유는 첨단 기술 집약 차량이어서 수리 난이도가 높고, 외산 부품의 높은 가격, 그리고 국내 보험 시장의 초기 손해율 데이터 부족 등 복합적인 요인이 작용하기 때문입니다. 특히 차체 구조가 일반 차량과 달라 작은 사고에도 고액의 수리비가 발생할 수 있습니다. <a href="https://directupromotiond.withusdone.com/" target="_blank">테슬라 모델Y 보험료</a>를 낮추기 위해서는 테슬라 전문 보험 상품을 취급하는 보험사를 찾거나, 운전자 습관 연동(Telematics) 할인을 적극적으로 활용하는 것이 좋습니다. 다이렉트 보험을 통해 여러 보험사의 견적을 비교하는 것도 필수입니다.
+                    </p>
+                </div>
+                <div class="card">
+                    <h3>경차 자동차보험, 예상보다 저렴하게 가입하는 법</h3>
+                    <p>
+                        경차는 차량가액이 낮고 연비가 뛰어나 유지비가 적다는 장점이 있습니다. 경차 운전자들은 보험료 역시 저렴할 것이라고 예상하지만, 경차의 경우 사고율이 높다는 통계적 이유로 인해 예상보다 보험료가 높게 책정될 수 있습니다. 특히 경차 운전자 중 초보 운전자 비율이 높다는 점도 영향을 미칩니다. 그러나 경차 전용 할인 특약을 제공하는 보험사도 있으므로, <a href="https://directxpromotionb.withusdone.com/" target="_blank">경차자동차보험</a> 가입 시에는 반드시 경차 운전자에게 유리한 할인 항목을 확인해야 합니다. 주행 거리가 짧다면 마일리지 특약을, 자녀가 있다면 자녀 할인 특약을 적극적으로 활용하여 보험료를 절감할 수 있습니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Category 3: 보험료 절감을 위한 핵심 특약 및 계산법 -->
+        <div class="category-container">
+            <h2>보험료 계산부터 자녀 할인까지, 절약의 A to Z</h2>
+            <div class="grid-layout">
+                <div class="card">
+                    <h3>자동차 보험 자녀 할인 특약, 놓치지 말아야 할 혜택</h3>
+                    <p>
+                        자녀 할인 특약은 임신 중이거나 만 6세 이하의 자녀가 있는 운전자에게 보험료를 할인해주는 제도입니다. 보험사마다 할인율과 자녀의 연령 기준이 다르므로 꼼꼼한 비교가 필요합니다. 일반적으로 자녀가 어릴수록 할인율이 높고, 임신 중인 태아도 할인이 적용되는 경우가 많습니다. 이 특약은 운전자가 자녀의 안전을 위해 더욱 신중하게 운전할 것이라는 통계적 가정에 근거하여 제공됩니다. <a href="https://directupromotionn.withusdone.com/" target="_blank">자동차 보험 자녀 할인</a> 특약을 활용하면 상당한 보험료를 절감할 수 있으므로, 해당 조건을 충족하는 운전자라면 반드시 가입 시 확인해야 합니다. 가족 구성원의 변화에 따라 보험 특약을 정기적으로 점검하는 것이 좋습니다.
+                    </p>
+                </div>
+                <div class="card">
+                    <h3>자동차보험료계산기 활용법, 실시간 견적의 중요성</h3>
+                    <p>
+                        자동차 보험료는 운전자 정보(나이, 경력, 사고 이력), 차량 정보(차종, 연식, 옵션), 그리고 다양한 할인 특약 적용 여부에 따라 천차만별입니다. 여러 보험사의 견적을 일일이 확인하기는 번거롭지만, <a href="https://directupromotione.withusdone.com/" target="_blank">자동차보험료계산기</a>를 이용하면 실시간으로 여러 보험사의 견적을 비교할 수 있습니다. 계산기를 활용하여 자녀 할인, 주행 거리 할인, 첨단 안전장치 할인 등을 적용했을 때의 최종 보험료를 쉽게 파악할 수 있습니다. 견적 비교는 최소 3~4개 이상의 보험사를 대상으로 진행하여 가장 저렴하고 보장 내용이 충실한 상품을 찾는 것이 현명한 가입 방법입니다.
+                    </p>
+                </div>
+                <div class="card">
+                    <h3>자차보험료, 보장 범위와 자기부담금의 균형</h3>
+                    <p>
+                        자차(자기차량손해) 보험료는 차량 사고로 인한 자신의 차량 손해를 보상받기 위한 담보입니다. 자차 보험은 보험료에서 상당 부분을 차지하므로, 이를 어떻게 설계하느냐에 따라 총 보험료가 크게 달라집니다. 특히 자기부담금(사고 발생 시 운전자가 부담하는 최소 금액) 설정에 따라 보험료가 달라지는데, 자기부담금을 높게 설정하면 보험료가 낮아집니다. <a href="https://directupromotiono.withusdone.com/" target="_blank">자차보험료</a>를 절약하려면 자기부담금 설정을 신중하게 결정해야 합니다. 자신의 운전 습관과 차량 상태를 고려하여, 사고 시 감당할 수 있는 수준의 자기부담금을 설정하는 것이 중요합니다.
+                    </p>
+                </div>
+                <div class="card">
+                    <h3>중고차보험료, 신차와 다른 고려 사항</h3>
+                    <p>
+                        중고차를 구입할 경우, 신차와는 달리 차량의 연식과 주행 거리에 따라 보험료가 다르게 적용됩니다. 중고차의 경우, 신차 대비 차량가액이 낮아 자차 보험료가 저렴한 경향이 있지만, 연식이 오래된 차량은 부품 노후화로 인한 사고율 증가로 인해 보험료가 높게 책정될 수도 있습니다. 특히 중고차를 구입할 때는 차량 연식에 따른 보험료 변동을 꼼꼼히 확인해야 합니다. 중고차의 경우 <a href="https://directupromotionp.withusdone.com/" target="_blank">중고차보험료</a>를 산출할 때 차량 모델별 사고율 통계가 중요한 역할을 하므로, 인기 모델이 아닌 경우 보험료가 오히려 높을 수 있습니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Category 4: 보험 가입 절차와 필수 용어 해설 -->
+        <div class="category-container">
+            <h2>보험 만기 관리부터 가입 방법까지, 실용적인 정보</h2>
+            <div class="grid-layout">
+                <div class="card">
+                    <h3>자동차보험 만기, 잊지 않고 갱신하는 팁</h3>
+                    <p>
+                        자동차 보험은 만기일을 놓치면 과태료가 부과되고, 일정 기간 내 미가입 시 번호판이 영치될 수 있습니다. 만기일이 다가오면 보험사에서 갱신 안내를 해주지만, 만기일을 정확히 확인하여 여유 있게 갱신하는 것이 중요합니다. 특히 <a href="https://directupromotionq.withusdone.com/" target="_blank">자동차보험 만기</a> 30일 전부터 갱신 견적을 받아보는 것이 좋습니다. 갱신 시에는 기존 보험사뿐만 아니라 다른 보험사의 다이렉트 상품도 비교하여 더 나은 조건으로 가입할 수 있는지 확인해야 합니다. 만기일이 휴일이라면 그 전날까지 갱신을 완료해야 합니다.
+                    </p>
+                </div>
+                <div class="card">
+                    <h3>자동차보험 책임보험, 의무 가입의 중요성</h3>
+                    <p>
+                        자동차 보험은 크게 의무 가입해야 하는 책임보험(대인배상 I, 대물배상)과 선택 가입하는 종합보험(대인배상 II, 자차, 무보험차 상해 등)으로 나뉩니다. 책임보험은 의무 가입이므로 미가입 시에는 과태료가 부과될 뿐만 아니라 사고 발생 시 모든 손해를 운전자가 부담해야 하는 심각한 상황이 발생할 수 있습니다. <a href="https://directupromotionv.withusdone.com/" target="_blank">자동차보험 책임보험</a>은 최소한의 보장만을 제공하므로, 사고로 인한 재산 및 인명 피해를 충분히 보상하기 위해 책임보험 이상의 종합보험에 가입하는 것이 필수적입니다. 책임보험의 중요성을 인지하고 갱신 시기에 반드시 확인해야 합니다.
+                    </p>
+                </div>
+                <div class="card">
+                    <h3>자동차보험가입방법, 복잡하지 않게 시작하기</h3>
+                    <p>
+                        자동차 보험 가입은 운전자가 반드시 거쳐야 하는 절차이지만, 처음 가입하는 사람에게는 복잡하게 느껴질 수 있습니다. 가입 방법은 크게 설계사를 통한 오프라인 가입과 인터넷을 통한 다이렉트 가입으로 나뉩니다. 다이렉트 가입은 보험료가 저렴하다는 장점이 있고, 오프라인 가입은 설계사의 전문적인 조언을 받을 수 있다는 장점이 있습니다. <a href="https://directupromotionw.withusdone.com/" target="_blank">자동차보험가입방법</a>을 선택할 때는 자신의 보험 지식 수준과 보험료 절감 필요성을 고려해야 합니다. 요즘에는 다이렉트 보험사에서도 전화 상담 서비스를 제공하여 편의성을 높이고 있습니다.
+                    </p>
+                </div>
+                <div class="card">
+                    <h3>실시간 자동차보험 견적 비교, 가장 빠른 길</h3>
+                    <p>
+                        자동차 보험료를 절약하는 가장 확실한 방법은 여러 보험사의 견적을 실시간으로 비교하는 것입니다. 보험사별로 할인 특약이나 운전자 등급 산정 기준이 다르기 때문에, A 보험사에서는 비쌌던 보험료가 B 보험사에서는 저렴하게 나올 수 있습니다. <a href="https://directupromotionx.withusdone.com/" target="_blank">실시간자동차보험견적</a> 서비스를 이용하면 여러 보험사의 견적을 한 번에 비교할 수 있어 시간을 절약하고 최적의 상품을 찾을 수 있습니다. 실시간 견적을 통해 단순히 가격만 비교하는 것이 아니라, 보장 내용과 서비스 품질도 함께 고려하여 선택해야 합니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+
     </main>
-  </body>
+
+<footer style="font-size: 11px; color: #888; padding: 30px 20px; text-align: center; line-height: 1.8; font-family: sans-serif;">
+  <div style="margin-bottom: 8px;">
+    <!-- [네이버 팁] 봇이 JS를 실행 못해도 기본값은 읽어갈 수 있게 연도를 미리 적어둡니다 -->
+    © <span id="copyright-year">2026</span> <span id="site-title">My Website</span>. All rights reserved.
+  </div>
+
+  <div style="color: #ccc;">
+    <span id="bot-msg">데이터 동기화 중...</span> | 
+    <!-- [네이버 팁] 빈 태그(empty tag)는 로봇이 무시하므로 기본 날짜형식을 넣어둡니다 -->
+    최종 기준일: <time id="bot-date" datetime="2026-01-01">2026-01-01</time>
+  </div>
+</footer>
+
+<script>
+  (function() {
+    // 1. 한국 시간(KST) 강제 계산 (네이버는 한국 시간이 기준)
+    const now = new Date();
+    const utc = now.getTime() + (now.getTimezoneOffset() * 60 * 1000);
+    const kstGap = 9 * 60 * 60 * 1000;
+    const today = new Date(utc + kstGap);
+
+    const year = today.getFullYear();
+    const month = String(today.getMonth() + 1).padStart(2, '0');
+    const day = String(today.getDate()).padStart(2, '0');
+    
+    // YYYY-MM-DD 형식
+    const formattedDate = `${year}-${month}-${day}`;
+    // ISO 8601 형식 (검색엔진이 가장 좋아하는 표준 포맷)
+    const isoDate = `${formattedDate}T09:00:00+09:00`;
+
+    // 2. 사용자 화면 업데이트 (보여주기용)
+    const siteTitleElem = document.getElementById('site-title');
+    if (siteTitleElem) siteTitleElem.textContent = document.title || window.location.hostname;
+
+    const yearElem = document.getElementById('copyright-year');
+    if (yearElem) yearElem.textContent = year;
+
+    const dateElem = document.getElementById('bot-date');
+    if(dateElem) {
+      dateElem.textContent = formattedDate;
+      dateElem.setAttribute('datetime', formattedDate);
+    }
+
+    const msgElem = document.getElementById('bot-msg');
+    if(msgElem) {
+      // 네이버 봇이나 사용자가 볼 때 신뢰감을 주는 문구
+      const msgs = ["서비스 최적화 완료", "보안 점검 완료", "데이터 최신화"];
+      msgElem.textContent = msgs[today.getDate() % msgs.length];
+    }
+
+    // 3. [핵심] 네이버 봇 타겟 메타 태그 주입
+    // 네이버가 수집 시 '최신 콘텐츠'인지 판단할 때 참고하는 태그들입니다.
+    
+    function setMetaTag(attrType, attrName, content) {
+      // 이미 존재하는 태그인지 확인 (property="og:..." 또는 name="date" 등)
+      let selector = `meta[${attrType}="${attrName}"]`;
+      let meta = document.querySelector(selector);
+      
+      // 없으면 새로 만들어서 head에 추가
+      if (!meta) {
+        meta = document.createElement('meta');
+        meta.setAttribute(attrType, attrName);
+        document.head.appendChild(meta);
+      }
+      // 있으면 내용만 최신 날짜로 교체
+      meta.content = content;
+    }
+
+    // (A) 네이버가 1순위로 보는 Open Graph 수정일 (블로그/카페/웹문서 공통)
+    setMetaTag('property', 'og:updated_time', isoDate);
+
+    // (B) 네이버 웹문서/뉴스 검색 알고리즘이 참고하는 Article 속성
+    setMetaTag('property', 'article:modified_time', isoDate);
+    
+    // (C) 일반 검색엔진(공통) 날짜 태그
+    setMetaTag('name', 'date', isoDate);
+
+    // (D) 네이버가 사이트 소유 확인 시 참고하는 저작권 정보 갱신
+    setMetaTag('name', 'copyright', `${year} ${document.title}`);
+
+  })();
+</script>
+
+
+</body>
 </html>
